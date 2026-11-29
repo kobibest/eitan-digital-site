@@ -62,6 +62,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 | `business-email-setup` | פתיחת מייל עסקי | מייל עסקי עם דומיין, מייל עסקי גוגל, כתובת מייל לעסק, SPF DKIM DMARC | published 2026-11-25 |
 | `digitization-in-organizations` | דיגיטציה בארגונים | דיגיטציה ארגונית, תהליך דיגיטציה בארגון, הובלת דיגיטציה, טרנספורמציה דיגיטלית בארגון | published 2026-11-26 |
 | `website-payment-integration` | שילוב מערכות תשלום באתר | סליקה באתר, דף תשלום לאתר, חיבור סליקה למערכת, תשלום באתר וחשבונית אוטומטית | published 2026-11-27 |
+| `organization-member-portal` | הקמת פורטל ארגוני | פורטל חברים, אזור אישי לחברים, פורטל לעמותה, אתר לארגון חברים | published 2026-11-29 |
 
 ## Search Console log
 - 2026-10-27: property verified, sitemap submitted 2026-10-24 (11 URLs, 0 indexed yet). No query data yet, the site is new.
@@ -111,3 +112,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
   - New: "דיגיטציה בארגונים" 2 impr pos 19.5 on the home page; erp-for-small-business already shows ("erp לעסקים קטנים" pos 75); "מייל עסקי" pos 17. google-workspace-email-migration 16 impr in 7 days (pos 25.4). whatsapp-business-api-vs-app 7d pos 15.5.
   - Published digitization-in-organizations.
 - 2026-11-27 daily: no new GSC days (latest still 2026-11-24); 28-day window 322 impr, 1 click, avg pos 30.7. Sitemap: 48 submitted, 0 reported indexed. "שילוב מערכות תשלום באתר" now pos 9.7 (was 15.5) on connecting-business-systems; whatsapp-business-api-vs-app 7d pos 15.5. Published website-payment-integration.
+- 2026-11-29 daily + weekly (28 days to 2026-11-28, data through 2026-11-27): 355 impr (was 322), 1 click, avg pos 30.4. Daily impressions rising: 14, 19, 26 on 25 to 27.11. Sitemap: 49 submitted, 0 reported indexed (read 2026-11-28).
+  - Top: small-business-digitization 65 impr pos 17.0 ("דיגיטציה עסקית" 62 pos 15.1, but 7d pos 29.7: watch); whatsapp-business-api-vs-app 62 pos 18.2 (7d 13.1); custom-erp 33 pos 44; building-an-erp-system 27 pos 48 (7d 42.9); google-workspace-email-migration 20 pos 27.5; erp-for-small-business 10 pos 41.3.
+  - New in 5-20: "erp לחנויות" pos 9 (erp-for-small-business); "הטמעת מערכת erp בארגון" pos 12 (building-an-erp-system); "וואטסאפ ביזנס" pos 12 on whatsapp-business-app-guide; privacy-amendment-13 pos 4; /en/whatsapp pos 1. "עמדות רישום לכנסים" 8 impr pos 26 on /conferences (needs Kobi's input). "הקמת פורטל ארגוני" pos 29.5.
+  - Weekly changes applied 2026-11-29 (self-checked): FAQ "איך מטמיעים מערכת ERP בארגון?" in building-an-erp-system; FAQ "חנות קטנה צריכה ERP?" in erp-for-small-business. Published organization-member-portal.
