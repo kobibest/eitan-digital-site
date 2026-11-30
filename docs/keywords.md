@@ -63,6 +63,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 | `digitization-in-organizations` | דיגיטציה בארגונים | דיגיטציה ארגונית, תהליך דיגיטציה בארגון, הובלת דיגיטציה, טרנספורמציה דיגיטלית בארגון | published 2026-11-26 |
 | `website-payment-integration` | שילוב מערכות תשלום באתר | סליקה באתר, דף תשלום לאתר, חיבור סליקה למערכת, תשלום באתר וחשבונית אוטומטית | published 2026-11-27 |
 | `organization-member-portal` | הקמת פורטל ארגוני | פורטל חברים, אזור אישי לחברים, פורטל לעמותה, אתר לארגון חברים | published 2026-11-29 |
+| `preventing-human-errors` | מניעת טעויות אנוש | טעויות אנוש בעסק, בקרה על תהליכים, התראות אוטומטיות, צמצום טעויות בעבודה | published 2026-11-30 |
 
 ## Search Console log
 - 2026-10-27: property verified, sitemap submitted 2026-10-24 (11 URLs, 0 indexed yet). No query data yet, the site is new.
@@ -116,3 +117,5 @@ Kobi wants a full daily review of the site in Google Search. Each run:
   - Top: small-business-digitization 65 impr pos 17.0 ("דיגיטציה עסקית" 62 pos 15.1, but 7d pos 29.7: watch); whatsapp-business-api-vs-app 62 pos 18.2 (7d 13.1); custom-erp 33 pos 44; building-an-erp-system 27 pos 48 (7d 42.9); google-workspace-email-migration 20 pos 27.5; erp-for-small-business 10 pos 41.3.
   - New in 5-20: "erp לחנויות" pos 9 (erp-for-small-business); "הטמעת מערכת erp בארגון" pos 12 (building-an-erp-system); "וואטסאפ ביזנס" pos 12 on whatsapp-business-app-guide; privacy-amendment-13 pos 4; /en/whatsapp pos 1. "עמדות רישום לכנסים" 8 impr pos 26 on /conferences (needs Kobi's input). "הקמת פורטל ארגוני" pos 29.5.
   - Weekly changes applied 2026-11-29 (self-checked): FAQ "איך מטמיעים מערכת ERP בארגון?" in building-an-erp-system; FAQ "חנות קטנה צריכה ERP?" in erp-for-small-business. Published organization-member-portal.
+- 2026-11-30 daily (28 days to 2026-11-29, data through 2026-11-28): 350 impr, 1 click, avg pos 29.8 (best so far). Sitemap: 49 submitted, 0 reported indexed (organization-member-portal not yet counted).
+  - "עמדות רישום לכנסים" 12 impr pos 24.9 (still waiting for Kobi on check-in). "איך עושים וואטסאפ עסקי" pos 8 and whatsapp-business-app-guide 7d pos 16.8; whatsapp-business-api-vs-app 7d pos 14.3; building-an-erp-system 7d pos 39.6 (was 42.9); google-workspace-email-migration 20 impr pos 26.3. Published preventing-human-errors.
