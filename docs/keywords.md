@@ -66,6 +66,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 | `preventing-human-errors` | מניעת טעויות אנוש | טעויות אנוש בעסק, בקרה על תהליכים, התראות אוטומטיות, צמצום טעויות בעבודה | published 2026-11-30 |
 | `internal-knowledge-bot` | בוט פנימי לעובדים | בוט ידע ארגוני, צ'אטבוט לעובדים, מאגר ידע פנימי, בוט AI לארגון | published 2026-12-01 |
 | `business-dashboard` | דשבורד ניהולי | דשבורד לעסק קטן, דוחות אוטומטיים לעסק, מדדי ביצוע לעסק, KPI לעסק | published 2026-12-02 |
+| `membership-signup-page` | דף הצטרפות לעמותה | טופס הצטרפות לחברים, הצטרפות חברים אונליין, תשלום דמי חבר, טופס הצטרפות להתאחדות | published 2026-12-03 |
 
 ## Search Console log
 - 2026-10-27: property verified, sitemap submitted 2026-10-24 (11 URLs, 0 indexed yet). No query data yet, the site is new.
@@ -123,3 +124,4 @@ Kobi wants a full daily review of the site in Google Search. Each run:
   - "עמדות רישום לכנסים" 12 impr pos 24.9 (still waiting for Kobi on check-in). "איך עושים וואטסאפ עסקי" pos 8 and whatsapp-business-app-guide 7d pos 16.8; whatsapp-business-api-vs-app 7d pos 14.3; building-an-erp-system 7d pos 39.6 (was 42.9); google-workspace-email-migration 20 impr pos 26.3. Published preventing-human-errors.
 - 2026-12-01 daily (28 days to 2026-11-30, data through 2026-11-29): 356 impr, 1 click, avg pos 30.1. Sitemap: 51 submitted, 0 reported indexed. Home page 7d pos 14.7 (7 impr); "מערכת איתן" pos 4 on /eitan; "וואטסאפ עסקי יתרונות וחסרונות" 21 impr pos 14.2; member-management 7d pos 20; "עמדות רישום לכנסים" 12 impr pos 24.9 (waiting for Kobi). Published internal-knowledge-bot.
 - 2026-12-02 daily: no new GSC days (latest still 2026-11-29); 28-day window 351 impr, 1 click, avg pos 30.1. Sitemap: 51 submitted (internal-knowledge-bot not yet counted), 0 reported indexed. Home page 7d pos 12.8; building-an-erp-system 7d pos 37.9; whatsapp-business-api-vs-app 7d pos 13.9. Published business-dashboard.
+- 2026-12-03 daily (28 days to 2026-12-02, data through 2026-11-30): 347 impr, 1 click, avg pos 30.0. Sitemap: 52 submitted, 0 reported indexed. "דיגיטציה בארגונים" 6 impr pos 25.8 on the home page (the new article not ranking for it yet); case study 7d pos 37.8 on "דיגיטציה עסקית"; /eitan 7d pos 4.7; building-an-erp-system 7d pos 36.1. Published membership-signup-page.
