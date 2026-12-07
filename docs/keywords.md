@@ -69,6 +69,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 | `membership-signup-page` | דף הצטרפות לעמותה | טופס הצטרפות לחברים, הצטרפות חברים אונליין, תשלום דמי חבר, טופס הצטרפות להתאחדות | published 2026-12-03 |
 | `facebook-leads-to-crm` | חיבור לידים מפייסבוק ל-CRM | לידים מפייסבוק, מודעות לידים, Facebook Lead Ads CRM, ניהול לידים מקמפיינים | published 2026-12-04 |
 | `payment-reminders` | תזכורת תשלום ללקוח | גבייה מלקוחות, נוסח תזכורת תשלום, תזכורת תשלום אוטומטית, חוב של לקוח | published 2026-12-06 |
+| `automated-explainer-videos` | סרטון הסבר לעסק | סרטוני הסבר אוטומטיים, הפקת סרטון הסבר, סרטון הדרכה למערכת, קריינות AI בעברית | published 2026-12-07 |
 
 ## Search Console log
 - 2026-10-27: property verified, sitemap submitted 2026-10-24 (11 URLs, 0 indexed yet). No query data yet, the site is new.
@@ -132,3 +133,4 @@ Kobi wants a full daily review of the site in Google Search. Each run:
   - Pages 28d: small-business-digitization 54 (pos 18.7; 7d 34.8, slipping), whatsapp-business-api-vs-app 62 (17.1), building-an-erp-system 40 (47.5), custom-erp 33, google-workspace-email-migration 32 (28.3), erp-for-small-business 21, /conferences 21, home page 20 (18.6), /eitan 14 (10.7), whatsapp-business-app-guide 11 (22.1).
   - Queries: "דיגיטציה בארגונים" 12 impr pos 22.6 on the home page; "פתיחת מייל עסקי" 7 impr pos 37.3 still on the migration article; "וואטסאפ עסקי" pos 6 on the app guide; case study 7d pos 29.6 on "דיגיטציה עסקית" (overlap with small-business-digitization); conference registration queries ("מערכת/מערכות רישום לכנסים") land on /conferences at 39 to 62, the review article does not show.
   - Weekly changes applied 2026-12-06 (self-checked): home page association result line links to digitization-in-organizations; google-workspace-email-migration intro links to business-email-setup; case study description and keywords no longer target "דיגיטציה עסקית"; conference-management-system-review title and an h2 now say "רישום". Published payment-reminders.
+- 2026-12-07 daily (28 days to 2026-12-06, data through 2026-12-05): 357 impr, 1 click, avg pos 31.3. 5.12 had 16 impr at avg pos 19.8 (best single day). Sitemap: 55 submitted (payment-reminders not yet counted), 0 reported indexed. New: "תוכנת erp לניהול עסק" pos 3 on erp-for-small-business; "ארגון כנסים" pos 18.5 on /conferences; data-migration-to-new-system shows (pos 34.5). Published automated-explainer-videos.
