@@ -70,6 +70,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 | `facebook-leads-to-crm` | חיבור לידים מפייסבוק ל-CRM | לידים מפייסבוק, מודעות לידים, Facebook Lead Ads CRM, ניהול לידים מקמפיינים | published 2026-12-04 |
 | `payment-reminders` | תזכורת תשלום ללקוח | גבייה מלקוחות, נוסח תזכורת תשלום, תזכורת תשלום אוטומטית, חוב של לקוח | published 2026-12-06 |
 | `automated-explainer-videos` | סרטון הסבר לעסק | סרטוני הסבר אוטומטיים, הפקת סרטון הסבר, סרטון הדרכה למערכת, קריינות AI בעברית | published 2026-12-07 |
+| `digital-client-file` | תיק לקוח דיגיטלי | ניהול תיקי לקוחות, מערכת לניהול תיקים, כרטיס לקוח, ניהול משרד דיגיטלי | published 2026-12-08 |
 
 ## Search Console log
 - 2026-10-27: property verified, sitemap submitted 2026-10-24 (11 URLs, 0 indexed yet). No query data yet, the site is new.
@@ -134,3 +135,4 @@ Kobi wants a full daily review of the site in Google Search. Each run:
   - Queries: "דיגיטציה בארגונים" 12 impr pos 22.6 on the home page; "פתיחת מייל עסקי" 7 impr pos 37.3 still on the migration article; "וואטסאפ עסקי" pos 6 on the app guide; case study 7d pos 29.6 on "דיגיטציה עסקית" (overlap with small-business-digitization); conference registration queries ("מערכת/מערכות רישום לכנסים") land on /conferences at 39 to 62, the review article does not show.
   - Weekly changes applied 2026-12-06 (self-checked): home page association result line links to digitization-in-organizations; google-workspace-email-migration intro links to business-email-setup; case study description and keywords no longer target "דיגיטציה עסקית"; conference-management-system-review title and an h2 now say "רישום". Published payment-reminders.
 - 2026-12-07 daily (28 days to 2026-12-06, data through 2026-12-05): 357 impr, 1 click, avg pos 31.3. 5.12 had 16 impr at avg pos 19.8 (best single day). Sitemap: 55 submitted (payment-reminders not yet counted), 0 reported indexed. New: "תוכנת erp לניהול עסק" pos 3 on erp-for-small-business; "ארגון כנסים" pos 18.5 on /conferences; data-migration-to-new-system shows (pos 34.5). Published automated-explainer-videos.
+- 2026-12-08 daily: no new GSC days (latest still 2026-12-05); 28-day window 345 impr, 1 click, avg pos 31.5. Sitemap: 56 submitted, 0 reported indexed. Articles published since 2026-11-25 (business-email-setup onward) have no impressions yet except erp-for-small-business and data-migration; watch. Published digital-client-file.
