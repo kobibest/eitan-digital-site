@@ -72,6 +72,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 | `automated-explainer-videos` | סרטון הסבר לעסק | סרטוני הסבר אוטומטיים, הפקת סרטון הסבר, סרטון הדרכה למערכת, קריינות AI בעברית | published 2026-12-07 |
 | `digital-client-file` | תיק לקוח דיגיטלי | ניהול תיקי לקוחות, מערכת לניהול תיקים, כרטיס לקוח, ניהול משרד דיגיטלי | published 2026-12-08 |
 | `mortgage-advisor-leads` | לידים ליועצי משכנתאות | ניהול לידים משכנתאות, CRM ליועצי משכנתאות, פניות למשרד משכנתאות, דף נחיתה ליועץ משכנתאות | published 2026-12-09 |
+| `privacy-training-for-staff` | הדרכת עובדים הגנת פרטיות | הדרכה תיקון 13, אבטחת מידע לעובדים, הדרכת פרטיות לארגון, מודעות לאבטחת מידע | published 2026-12-10 |
 
 ## Search Console log
 - 2026-10-27: property verified, sitemap submitted 2026-10-24 (11 URLs, 0 indexed yet). No query data yet, the site is new.
@@ -139,3 +140,4 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 - 2026-12-08 daily: no new GSC days (latest still 2026-12-05); 28-day window 345 impr, 1 click, avg pos 31.5. Sitemap: 56 submitted, 0 reported indexed. Articles published since 2026-11-25 (business-email-setup onward) have no impressions yet except erp-for-small-business and data-migration; watch. Published digital-client-file.
 - 2026-12-09 daily (28 days to 2026-12-08, data through 2026-12-06): 369 impr, 2 clicks (second click: wa-reader-review at pos 1 on 6.12, query hidden by Google), avg pos 30.3. 6.12: 30 impr at avg pos 17.9 (best day so far). Sitemap: 58 submitted, 0 reported indexed.
   - 7d: whatsapp-business-api-vs-app pos 10.4 ("וואטסאפ ביזנס" pos 9, "יתרונות וחסרונות" pos 7); app guide "וואצאפ ביזנס" pos 4; google-workspace-email-migration 14 impr pos 19.9; building-an-erp-system pos 31.1; ai-customer-service-bot pos 5.5; recurring-payments pos 9.5; "ארגון כנסים אונליין" pos 12. Published mortgage-advisor-leads.
+- 2026-12-10 daily (28 days to 2026-12-09, data through 2026-12-07): 373 impr, 3 clicks (third click: member-management-system-organization on 7.12, pos 7), avg pos 30.9. 7.12: 21 impr. Sitemap: 58 submitted, 0 reported indexed. 7d: home page pos 5.7; google-workspace-email-migration 16 impr pos 15.6; whatsapp-business-api-vs-app pos 11; recurring-payments pos 11.7; business-dashboard first impression. Published privacy-training-for-staff.
