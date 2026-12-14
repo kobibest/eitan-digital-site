@@ -75,6 +75,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 | `privacy-training-for-staff` | הדרכת עובדים הגנת פרטיות | הדרכה תיקון 13, אבטחת מידע לעובדים, הדרכת פרטיות לארגון, מודעות לאבטחת מידע | published 2026-12-10 |
 | `whatsapp-broadcast-messages` | הודעות תפוצה בוואטסאפ | רשימת תפוצה וואטסאפ עסקי, שליחת הודעות ווצאפ ללקוחות, דיוור בווצאפ, חסימת מספר וואטסאפ | published 2026-12-11 |
 | `invoice-allocation-number` | מספר הקצאה | מספר הקצאה לחשבונית, חשבוניות ישראל, מספר הקצאה 5000, בקשת מספר הקצאה | published 2026-12-13 |
+| `digital-forms-for-business` | טפסים דיגיטליים | טופס דיגיטלי לעסק, טופס מקוון, טפסים אונליין לעסקים, טופס דיגיטלי עם חתימה | published 2026-12-14 |
 
 ## Search Console log
 - 2026-10-27: property verified, sitemap submitted 2026-10-24 (11 URLs, 0 indexed yet). No query data yet, the site is new.
@@ -148,3 +149,5 @@ Kobi wants a full daily review of the site in Google Search. Each run:
   - Pages 28d: building-an-erp-system 59 (pos 43; 7d 35.8, "בניית מערכת erp" 48 impr pos 44.5), whatsapp-business-api-vs-app 55 (15.7; 7d 8.8), google-workspace-email-migration 54 (23.0; 7d 22 impr pos 15.3), small-business-digitization 38 (22.3; 7d 18.8, recovering), erp-for-small-business 36 (48; "erp לעסקים קטנים" 24 impr pos 61), /conferences 31 (27.7), home page 24 (18.1), whatsapp-business-app-guide 22, /eitan 15 (8.9; 7d 3.4).
   - Watch items: "עמדות רישום לכנסים" 13 impr pos 24.8 on /conferences (check-in added 12-11, too early to see); "דיגיטציה בארגונים" 13 impr pos 21.8 still on the home page; "פתיחת מייל עסקי" 8 impr pos 35.9 still on the migration article, business-email-setup not showing yet; "דיגיטציה עסקית" now mostly on small-business-digitization (32 impr pos 16.2), case study 10 at 34.8.
   - Weekly change: website-payment-integration links to the new article. No title changes this week (last week's changes need more time). Published invoice-allocation-number.
+- 2026-12-14 daily (28 days to 2026-12-13, data through 2026-12-12): 429 impr (new high), 3 clicks, avg pos 29.1. 12.12: 22 impr. Sitemap: 61 submitted (invoice-allocation-number not yet counted), 0 reported indexed.
+  - 7d: small-business-digitization pos 10.8 (was 18.8); erp-for-small-business 17 impr pos 35.1 ("מערכת erp לניהול עסק" pos 3.5, "erp לענף הסיטונאות" pos 18); /eitan pos 2.7; privacy-amendment-13 pos 2; wa-reader-review pos 9; google-workspace-email-migration 12 impr pos 18.4; building-an-erp-system 16 impr pos 36.6. Published digital-forms-for-business.
