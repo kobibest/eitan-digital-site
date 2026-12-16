@@ -77,6 +77,7 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 | `invoice-allocation-number` | מספר הקצאה | מספר הקצאה לחשבונית, חשבוניות ישראל, מספר הקצאה 5000, בקשת מספר הקצאה | published 2026-12-13 |
 | `digital-forms-for-business` | טפסים דיגיטליים | טופס דיגיטלי לעסק, טופס מקוון, טפסים אונליין לעסקים, טופס דיגיטלי עם חתימה | published 2026-12-14 |
 | `online-appointment-scheduling` | קביעת פגישות אונליין | מערכת לקביעת פגישות, זימון פגישות ללקוחות, יומן פגישות לעסק, קביעת תורים אונליין | published 2026-12-15 |
+| `customer-requests-management` | ניהול פניות לקוחות | מערכת לניהול פניות, טיפול בפניות לקוחות, פניות לקוחות בוואטסאפ, שירות לקוחות לעסק קטן | published 2026-12-16 |
 
 ## Search Console log
 - 2026-10-27: property verified, sitemap submitted 2026-10-24 (11 URLs, 0 indexed yet). No query data yet, the site is new.
@@ -153,3 +154,4 @@ Kobi wants a full daily review of the site in Google Search. Each run:
 - 2026-12-14 daily (28 days to 2026-12-13, data through 2026-12-12): 429 impr (new high), 3 clicks, avg pos 29.1. 12.12: 22 impr. Sitemap: 61 submitted (invoice-allocation-number not yet counted), 0 reported indexed.
   - 7d: small-business-digitization pos 10.8 (was 18.8); erp-for-small-business 17 impr pos 35.1 ("מערכת erp לניהול עסק" pos 3.5, "erp לענף הסיטונאות" pos 18); /eitan pos 2.7; privacy-amendment-13 pos 2; wa-reader-review pos 9; google-workspace-email-migration 12 impr pos 18.4; building-an-erp-system 16 impr pos 36.6. Published digital-forms-for-business.
 - 2026-12-15 daily: no new GSC days (latest still 2026-12-12); 28-day window 420 impr, 3 clicks, avg pos 29.1. Sitemap: 63 submitted, 0 reported indexed. 7d (to 12.12): small-business-digitization pos 8; erp-for-small-business 13 impr pos 21.3 (was 35); google-workspace-email-migration pos 14.6; member-management pos 8.7; /eitan pos 2.5. Published online-appointment-scheduling.
+- 2026-12-16 daily (28 days to 2026-12-15, data through 2026-12-14): 446 impr (new high), 3 clicks, avg pos 29.3. 13.12: 17 impr, 14.12: 19. Sitemap: 63 submitted, 0 reported indexed. New: "תיק דיגיטלי" pos 6 on digital-client-file; "ניהול ספרים באוטומציה" pos 13.8 on /blog; "erp לארגון נדלן" pos 29.5. 7d: small-business-digitization pos 11.7; whatsapp-business-api-vs-app 11.8; building-an-erp-system 19 impr pos 36.4; erp-for-small-business 37.3; /conferences 36.6 (down from 27). Published customer-requests-management.
