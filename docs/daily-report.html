@@ -1,0 +1,138 @@
+<title>דוח חיפוש יומי</title>
+<meta name="claude:search" content="Daily Google Search status report for digital.m-eitan.co.il in Hebrew: impressions, clicks, average position, sitemap indexing, top pages and the article published that day. A light branded page with key figures, a daily impressions bar chart and a page-ranking chart, like a morning SEO briefing.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#171A2F;--paper:#F4F6F9;--card:#FBFCFD;--line:#DCE1EA;--green:#12B886;--gt:#0A7F5E;--muted:#565C70;--mint:#E3F7F0;--warn:#B4541A;--warnbg:#FBEDE3}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--paper);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans Hebrew",Arial,sans-serif;margin:0;overflow-x:clip}
+.r{direction:rtl}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-family:Rubik,Arial,sans-serif;line-height:1.1;margin:0}
+a{color:var(--gt)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:42px;height:42px}
+.brand b{font:700 1.6rem/1 Rubik,Arial,sans-serif;display:block}
+.brand small{color:var(--muted);font-size:.85rem}
+.date{font-weight:600;color:var(--muted);text-align:left}
+.date span{display:block;font:600 1.05rem Rubik,Arial,sans-serif;color:var(--ink)}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:700;max-width:18em;margin-bottom:12px}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:44em;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.k{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.k .v{font:700 clamp(2rem,4.4vw,2.9rem)/1 Rubik,Arial,sans-serif;display:block;margin:6px 0}
+.k .l{font-weight:600;color:var(--muted);font-size:.95rem}
+.k .d{font-size:.9rem;color:var(--muted)}
+.k .d.up{color:var(--gt);font-weight:600}
+.k.main{background:var(--ink);color:#fff;border-color:var(--ink)}
+.k.main .l,.k.main .d{color:#B7BDD0}.k.main .d.up{color:#7FE0BF}
+.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px clamp(16px,3vw,28px)}
+.panel h2{font-size:1.45rem;margin-bottom:4px}
+.sub{color:var(--muted);font-size:.92rem;margin:0 0 18px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:190px;border-bottom:2px solid var(--ink);padding-top:22px}
+.bars div{flex:1;background:var(--green);border-radius:8px 8px 0 0;position:relative}
+.bars div.hi{background:var(--ink)}
+.bars b{position:absolute;top:-22px;inset-inline:0;text-align:center;font:600 .85rem Rubik,Arial,sans-serif}
+.days{display:flex;gap:8px;font-size:.78rem;color:var(--muted);margin-top:6px}
+.days span{flex:1;text-align:center}
+.pos{display:grid;gap:12px}
+.row .n{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:.95rem}
+.row .n em{font-style:normal;color:var(--muted);font-weight:500;white-space:nowrap}
+.track{height:12px;background:#EAEEF3;border-radius:99px;position:relative;margin-top:6px;overflow:hidden}
+.track i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:99px;background:var(--green)}
+.track i.far{background:#9AA3B8}
+.p1{font-size:.85rem;color:var(--muted);margin-top:14px}
+.moves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.moves{grid-template-columns:1fr}}
+.m{border-radius:18px;padding:18px 20px;background:var(--mint)}
+.m.w{background:var(--warnbg)}
+.m.n{background:var(--card);border:1px solid var(--line)}
+.m h3{font-size:1.1rem;margin-bottom:8px}
+.m ul{margin:0;padding-inline-start:18px}.m li{margin-bottom:6px}
+.art{display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:start}
+@media(max-width:860px){.art{grid-template-columns:1fr}}
+.art h2{font-size:clamp(1.5rem,3vw,2rem);margin:6px 0 12px}
+.tag{display:inline-block;background:var(--mint);color:var(--gt);font-weight:600;font-size:.88rem;padding:4px 12px;border-radius:99px}
+.btn{display:inline-block;margin-top:14px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px}
+.check{background:var(--warnbg);border-radius:16px;padding:16px 18px}
+.check h3{font-size:1.05rem;margin-bottom:6px;color:var(--warn)}
+.done{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.done span{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:.88rem;background:#fff}
+.done span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-inline-end:7px}
+footer{color:var(--muted);font-size:.88rem}
+</style>
+<div class="r" lang="he" dir="rtl">
+<div class="band top"><div class="in" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;width:100%">
+  <div class="brand"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="46" y="10" width="28" height="28" rx="6" fill="#12B886"/><rect x="57" y="38" width="6" height="14" fill="#171A2F"/><rect x="24" y="50" width="72" height="6" rx="3" fill="#171A2F"/><rect x="24" y="52" width="6" height="16" fill="#171A2F"/><rect x="57" y="52" width="6" height="16" fill="#171A2F"/><rect x="90" y="52" width="6" height="16" fill="#171A2F"/><rect x="13" y="68" width="28" height="28" rx="6" fill="#171A2F"/><rect x="46" y="68" width="28" height="28" rx="6" fill="#171A2F"/><rect x="79" y="68" width="28" height="28" rx="6" fill="#171A2F"/></svg><div><b>איתן</b><small>דוח חיפוש יומי · digital.m-eitan.co.il</small></div></div>
+  <div class="date" id="date"></div>
+</div></div>
+
+<div class="band hero"><div class="in">
+  <h1 id="headline"></h1>
+  <p id="lede"></p>
+  <div class="kpis" id="kpis"></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="in grid">
+  <div class="panel"><h2>חשיפות ביום</h2><p class="sub" id="barsub"></p><div class="bars" id="bars"></div><div class="days" id="days"></div></div>
+  <div class="panel"><h2>מיקום הדפים, 7 ימים</h2><p class="sub">פס ארוך יותר הוא מיקום טוב יותר. ירוק: בעמוד הראשון או קרוב אליו.</p><div class="pos" id="pos"></div><p class="p1">מיקום 10 ומטה הוא העמוד הראשון של Google.</p></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="in"><div class="moves" id="moves"></div></div></div>
+
+<div class="band" style="padding-top:0"><div class="in panel art">
+  <div><span class="tag">המאמר שפורסם היום</span><h2 id="atitle"></h2><p id="aabout" style="margin:0"></p><p style="margin:10px 0 0"><b>מילת מפתח:</b> <span id="akw"></span></p><a class="btn" id="alink" href="#">לקריאת המאמר באתר</a></div>
+  <div><div class="check"><h3>כדאי שתבדוק</h3><p id="acheck" style="margin:0"></p></div><div class="done" id="done"></div></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="in"><footer id="foot"></footer></div></div>
+</div>
+<script>
+{
+const R={
+  date:"יום רביעי, 16 בדצמבר 2026",
+  dataTo:"14.12",
+  headline:"החשיפות בשיא חדש: 446 ב-28 הימים האחרונים",
+  lede:"\"תיק דיגיטלי\" נכנס לעמוד הראשון שבוע אחרי הפרסום, ודיגיטציה לעסק קטן קרוב אליו. הקליקים עדיין 3 בלבד, ו-Google עוד לא מדווח על דפים באינדקס.",
+  kpis:[
+    {l:"חשיפות, 28 יום",v:"446",d:"+26 מהדוח הקודם",up:1,main:1},
+    {l:"קליקים",v:"3",d:"בלי שינוי השבוע"},
+    {l:"מיקום ממוצע",v:"29.3",d:"היה 29.1"},
+    {l:"מפת האתר",v:"63",d:"כתובות הוגשו, 0 מדווחות באינדקס"}
+  ],
+  days:[["6.12",30],["7.12",21],["8.12",26],["9.12",14],["10.12",17],["11.12",22],["12.12",22],["13.12",17],["14.12",19]],
+  pages:[
+    ["תיקון 13 לחוק הפרטיות",4],["עמוד מערכת איתן",5.5],["תיק לקוח דיגיטלי",6],["דיגיטציה לעסק קטן",11.7],["וואטסאפ ביזנס או API",11.8],["חיבור לידים מפייסבוק",14.3],["מדריך וואטסאפ עסקי",18.7],["מעבר מייל ל-Google Workspace",20.3],["בניית מערכת ERP",36.4],["עמוד הכנסים",36.6]
+  ],
+  moves:[
+    {c:"",h:"עלה",i:["\"תיק דיגיטלי\": מקום 6, שבוע אחרי הפרסום","\"ניהול ספרים באוטומציה\": עמוד הבלוג במקום 13.8","דיגיטציה לעסק קטן: מקום 11.7, היה 18.8 לפני שבוע"]},
+    {c:"w",h:"לעקוב",i:["עמוד הכנסים ירד למקום 36.6, היה סביב 27. מעט חשיפות, כנראה תנודה","בניית מערכת ERP: הכי הרבה חשיפות באתר, אבל במקום 36","\"פתיחת מייל עסקי\" עדיין נוחת על מאמר המעבר ולא על המדריך"]},
+    {c:"n",h:"חדש בחיפוש",i:["\"erp לארגון נדלן\": מקום 29.5","\"erp לענף הסיטונאות\": מקום 15","\"מערכת erp לניהול עסק\": מקום 3.5"]}
+  ],
+  article:{title:"ניהול פניות לקוחות: איך יודעים מה פתוח, מי מטפל ומה כבר נאמר ללקוח",url:"https://digital.m-eitan.co.il/blog/customer-requests-management",kw:"ניהול פניות לקוחות",
+    about:"מדריך מעשי לעסק קטן: ריכוז כל הערוצים למקום אחד, אחראי לכל פנייה, ארבעה סטטוסים וזמן תגובה, מה להפוך לאוטומטי, ואילו מדדים מראים שזה עובד. בחיפוש בעברית מופיעים היום רק מאמרים כלליים.",
+    check:"המאמר אומר שמערכת הווצאפ שאתה מטמיע כוללת בוט שעונה לשאלות ומעביר לנציג כשצריך. הניסוח מעמוד הווצאפ באתר. כדאי לוודא שזה מדויק."},
+  done:["עובדות נבדקו","קישורים פנימיים תקינים","נבדק בנייד ובמחשב","פורסם באתר","מפת האתר נשלחה מחדש"],
+  foot:"מקור: Google Search Console. הנתונים מתעכבים ביומיים-שלושה, ולכן הדוח מגיע עד 14.12. מיקום ממוצע נמוך יותר הוא טוב יותר."
+};
+const $=id=>document.getElementById(id);
+$("date").innerHTML='<span>'+R.date+'</span>נתונים עד '+R.dataTo;
+$("headline").textContent=R.headline;$("lede").textContent=R.lede;
+$("kpis").innerHTML=R.kpis.map(k=>`<div class="k${k.main?' main':''}"><span class="l">${k.l}</span><span class="v">${k.v}</span><span class="d${k.up?' up':''}">${k.d}</span></div>`).join('');
+const mx=Math.max(...R.days.map(d=>d[1]));
+const avg=Math.round(R.days.reduce((s,d)=>s+d[1],0)/R.days.length);$("barsub").textContent="ממוצע "+avg+" חשיפות ביום, שיא "+mx+". העמודה הכהה היא השיא.";
+$("bars").innerHTML=R.days.map(d=>`<div class="${d[1]===mx?'hi':''}" style="height:${d[1]/mx*100}%"><b>${d[1]}</b></div>`).join('');
+$("days").innerHTML=R.days.map(d=>`<span>${d[0]}</span>`).join('');
+$("pos").innerHTML=R.pages.map(p=>`<div class="row"><div class="n"><span>${p[0]}</span><em>מקום ${p[1]}</em></div><div class="track"><i class="${p[1]>20?'far':''}" style="width:${Math.max(4,(1-(p[1]-1)/50)*100)}%"></i></div></div>`).join('');
+$("moves").innerHTML=R.moves.map(m=>`<div class="m ${m.c}"><h3>${m.h}</h3><ul>${m.i.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const a=R.article;$("atitle").textContent=a.title;$("aabout").textContent=a.about;$("akw").textContent=a.kw;$("alink").href=a.url;$("acheck").textContent=a.check;
+$("done").innerHTML=R.done.map(x=>`<span>${x}</span>`).join('');
+$("foot").textContent=R.foot;
+}
+</script>
