@@ -85,3 +85,4 @@ Since 2026-11-18 Kobi does not approve each article. He asked that every fact be
 
 ## Daily report artifact (since 2026-12-16)
 Kobi asked for the daily report as a light, site-branded artifact instead of a long chat message. Source: `docs/daily-report.html` (excluded from deploy). Each run edits only the `R` data object, checks it at 390 and 1000 px, and republishes from the same path so the link stays https://claude.ai/artifact/4ucnqBUfS7sPnBjAt37TWB. The chat message is then one line with the main finding plus the two links.
+- [x] ניהול משימות לצוות (ניהול משימות לצוות) → team-task-management, published 2026-12-17. Hebrew results: financa, Tasksboard vendor page, Website Planet; English Homebase/Salesforce. Gap: concrete per-task fields, assignment flow, auto-created tasks from business events, weekly routine. No product claims, no external numbers, no claims about Kobi.
